@@ -1,5 +1,7 @@
 # OpenMLOps
 
+**Fait par Joseph Mukubu Kapoya**
+
 **Classification d’images CNN sur CIFAR-10** — pipeline MLOps de bout en bout, 100 % open source et entièrement containerisée.
 
 Du dataset versionné jusqu’à la surveillance en production : ingestion, validation, entraînement, registry, export ONNX, détection de dérive et réentraînement automatique.
@@ -39,6 +41,7 @@ Du dataset versionné jusqu’à la surveillance en production : ingestion, vali
 - [Livrables](#livrables)
 - [Dépannage](#dépannage)
 - [Hors périmètre](#hors-périmètre)
+- [Auteur](#auteur)
 - [Licence](#licence)
 
 ## Pourquoi ce projet
@@ -487,6 +490,11 @@ Arrêt simple : `docker compose down`
 - entraînement distribué multi-GPU ;
 - CI/CD GitHub Actions (peut être ajouté ultérieurement).
 
+## Auteur
+
+Projet **fait par Joseph Mukubu Kapoya**.
+
 ## Licence
 
-MIT — usage, modification et distribution libres, avec conservation de la mention de copyright.
+MIT — usage, modification et distribution libres, avec conservation de la mention de copyright.  
+Copyright (c) 2026 Joseph Mukubu Kapoya.
