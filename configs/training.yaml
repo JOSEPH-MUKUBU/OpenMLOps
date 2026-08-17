@@ -1,0 +1,68 @@
+seed: 42
+dataset:
+  name: cifar-10
+  image_shape: [32, 32, 3]
+  num_classes: 10
+  class_names:
+    - airplane
+    - automobile
+    - bird
+    - cat
+    - deer
+    - dog
+    - frog
+    - horse
+    - ship
+    - truck
+  raw_dir: data/raw
+  processed_dir: data/processed
+  images_file: images.npy
+  labels_file: labels.npy
+
+split:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  stratify: true
+
+preprocessing:
+  rescale: 255.0
+  augmentation: true
+  rotation_range: 10
+  width_shift_range: 0.1
+  height_shift_range: 0.1
+  horizontal_flip: true
+  zoom_range: 0.1
+
+model:
+  name: cifar10_cnn
+  conv_filters: [32, 64, 128]
+  kernel_size: 3
+  dense_units: 256
+  dropout: 0.25
+  optimizer: adam
+  learning_rate: 0.001
+  loss: categorical_crossentropy
+
+training:
+  batch_size: 64
+  epochs: 15
+  early_stopping_patience: 4
+  reduce_lr_patience: 2
+  reduce_lr_factor: 0.5
+  min_lr: 0.00001
+  accuracy_threshold: 0.75
+  # quick: smoke test CPU | full: objectif ≥ 75 %
+  quick_epochs: 2
+  quick_max_samples: 8000
+
+export:
+  format: onnx
+  opset: 13
+  output_dir: exports
+
+mlflow:
+  experiment_name: cifar10-cnn
+  registered_model_name: cifar10-cnn
+  staging_threshold: 0.70
+  production_threshold: 0.75

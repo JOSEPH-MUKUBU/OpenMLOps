@@ -1,0 +1,4 @@
+# Forcer LF pour les scripts exécutés dans Linux (évite les erreurs $'\r' sous Windows)
+*.sh text eol=lf
+docker/entrypoint.py text eol=lf
+docker-compose.yml text eol=lf

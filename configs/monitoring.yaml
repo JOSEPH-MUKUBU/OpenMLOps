@@ -1,0 +1,26 @@
+inference:
+  log_dir: data/inference
+  log_file: inference_logs.parquet
+  sample_size: 2000
+  simulate_production: true
+  simulate_drift: true
+  drift_noise_std: 25.0
+  brightness_shift: 40.0
+
+evidently:
+  report_dir: reports
+  html_report: drift_report.html
+  json_report: drift_report.json
+  drift_share_threshold: 0.50
+
+retraining:
+  # automatic | semi-automatic
+  mode: automatic
+  accuracy_drop_threshold: 0.05
+  trigger_flag: artifacts/retrain_requested.json
+
+baseline:
+  metrics_file: artifacts/baseline_metrics.json
+
+storage:
+  monitoring_prefix: reports

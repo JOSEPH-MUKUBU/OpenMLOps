@@ -1,0 +1,10 @@
+# DVC ignore
+.venv
+__pycache__
+.zen
+mlruns
+reports
+artifacts
+models
+data/processed
+data/inference

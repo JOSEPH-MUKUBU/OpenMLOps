@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# TensorFlow / Keras
+.keras/
+*.h5
+*.keras
+checkpoints/
+
+# MLflow / ZenML local
+mlruns/
+mlartifacts/
+.zen/
+.zenml/
+
+# DVC cache (les fichiers .dvc restent versionnés)
+.dvc/cache
+.dvc/tmp
+.dvc/config.local
+*.dvc.lock
+
+# Données et artefacts générés
+data/raw/*.npy
+data/raw/*.npz
+data/raw/cifar-10-batches-py/
+data/processed/
+data/inference/
+models/**
+!models/.gitkeep
+reports/**
+!reports/.gitkeep
+!reports/index.html
+!reports/drift_report.html
+!reports/drift_report.json
+artifacts/**
+!artifacts/.gitkeep
+exports/**
+!exports/.gitkeep
+
+# Secrets / env
+.env
+*.pem
+credentials.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
